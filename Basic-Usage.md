@@ -43,21 +43,11 @@ my_track.insStar(90,10) # Star
 my_track.insSlowMo(90,10) # Slow Motion
 ```
 
----
-
-
-Some new syntax (still in beta):
-
-```python
-my_track.moveTrack('f', track_code.txt, x, y)
-```
-This syntax moves tracks. If you would like to use a variable instead, declare the variable beforehand and the change the 'f' to 'v', and use a variable name instead of a file name.
-
 --- 
 NOTE:
-  - All beta developments are in the *beta* branch. If you would like to help, file an issue and I will get back to you ASAP.
+  - All beta developments are in the *beta* branch. If you would like to help, file an issue or pull request and I will get back to you ASAP.
   
 ---
 
 
-This was all inspired by frhd.js, a library made by ObeyLordGoomy that does the same thing, but for JavaScript
+This project was inspired by frhd.js, a library made by ObeyLordGoomy that does the same thing, but for JavaScript
